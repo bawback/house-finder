@@ -12524,24 +12524,24 @@
    "pages": 0
   },
   "myhome-dublin": {
-   "error": null,
-   "listings": 20,
-   "pages": 1
+   "error": "HTTP 403",
+   "listings": 0,
+   "pages": 0
   },
   "myhome-kildare": {
-   "error": null,
-   "listings": 20,
-   "pages": 1
+   "error": "skipped: site blocked an earlier search this run",
+   "listings": 0,
+   "pages": 0
   },
   "myhome-meath": {
-   "error": null,
-   "listings": 20,
-   "pages": 1
+   "error": "skipped: site blocked an earlier search this run",
+   "listings": 0,
+   "pages": 0
   },
   "myhome-wicklow": {
-   "error": null,
-   "listings": 20,
-   "pages": 1
+   "error": "skipped: site blocked an earlier search this run",
+   "listings": 0,
+   "pages": 0
   }
  },
  "telegram_offset": 593474601
