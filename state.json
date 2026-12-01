@@ -2,7 +2,7 @@
  "chats": [
   -4628346768
  ],
- "last_email_uid": 115,
+ "last_email_uid": 116,
  "last_full_sweep": 1796054658,
  "paused": false,
  "pending": {},
@@ -208,6 +208,7 @@
   "https://www.daft.ie/for-sale/41-brookdale-way-swords-co-dublin/6725602": 1795390633,
   "https://www.daft.ie/for-sale/43-highfield-crescent-swords-co-dublin/6732623": 1795798877,
   "https://www.daft.ie/for-sale/44-parsons-court-newcastle-co-dublin/6728618": 1795437081,
+  "https://www.daft.ie/for-sale/5-annfield-drive-castleknock-co-dublin/6734410": 1796122869,
   "https://www.daft.ie/for-sale/5-ash-park-avenue-lucan-co-dublin/6720913": 1795390627,
   "https://www.daft.ie/for-sale/5-belarmine-square-dublin-18-stepaside-dublin-18/6723806": 1795390734,
   "https://www.daft.ie/for-sale/5-mulberry-park-stratford-on-slaney-co-wicklow/6731557": 1795795273,
@@ -9295,6 +9296,28 @@
     "Ber Energy Rating C as raised after May 26th 2026 BER Details BER: C1 Directions As per Eircode W23H2DO Viewing Details Strictly by appointment with the Agent Brid Feely MIPAV on 0872052649 Show more"
    ]
   },
+  "8f0d2db3ce": {
+   "_sent_at": 1796122869,
+   "address": "5 Annfield Drive Castleknock Co Dublin",
+   "agent_email": null,
+   "agent_name": null,
+   "agent_phone": null,
+   "bathrooms": null,
+   "bedrooms": null,
+   "ber": null,
+   "description": "",
+   "details_fetched": false,
+   "floor_area_m2": null,
+   "image": null,
+   "new_build": false,
+   "parking": null,
+   "price": null,
+   "property_type": null,
+   "sale_agreed": false,
+   "source": "daft",
+   "url": "https://www.daft.ie/for-sale/5-annfield-drive-castleknock-co-dublin/6734410",
+   "viewings": []
+  },
   "8f33d8a181": {
    "_sent_at": 1794481270,
    "address": "Lagore Little, Ratoath, Co. Meath",
@@ -11743,30 +11766,6 @@
    "url": "https://www.myhome.ie/residential/brochure/2-bedroom-house-donaghcumper-gate-dublin-road-celbridge-co-kildare/5016952",
    "viewings": [
     "Open viewing Sat Oct 31, 11am - 12pm"
-   ]
-  },
-  "e12ab4de18": {
-   "_sent_at": 1793307260,
-   "address": "Waterloo Collection Waterloo Road Ballsbridge Dublin 4",
-   "agent_email": null,
-   "agent_name": null,
-   "agent_phone": null,
-   "bathrooms": 4,
-   "bedrooms": 4,
-   "ber": null,
-   "description": "Waterloo Collection Waterloo Road Ballsbridge Dublin 4, 4 Bed, asking price POA, brought to market by Reverie Developments, Residential - 4986514 (rated A)",
-   "details_fetched": true,
-   "floor_area_m2": 224.0,
-   "image": "https://photos-a.propertyimages.ie/media/4/1/5/4986514/a11cae00-86d9-49e9-8f99-8befac832585_x.jpg",
-   "new_build": true,
-   "parking": 1,
-   "price": 80000,
-   "property_type": "terraced",
-   "sale_agreed": false,
-   "source": "myhome",
-   "url": "https://www.myhome.ie/residential/brochure/waterloo-collection-waterloo-road-ballsbridge-dublin-4/4986514",
-   "viewings": [
-    "A rated energy performance BER Details BER: A Viewing Details Viewing by appointment Show more"
    ]
   },
   "e25aafef41": {
