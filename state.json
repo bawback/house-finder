@@ -2,7 +2,7 @@
  "chats": [
   -4628346768
  ],
- "last_email_uid": 126,
+ "last_email_uid": 127,
  "last_full_sweep": 1796202072,
  "paused": false,
  "pending": {},
@@ -234,6 +234,7 @@
   "https://www.daft.ie/for-sale/60-monastery-walk-clondalkin-dublin-22/6725279": 1795390630,
   "https://www.daft.ie/for-sale/60-monastery-walk-clondalkin-dublin-22/6735977": 1796232658,
   "https://www.daft.ie/for-sale/60-the-oaks-ridgewood-swords-co-dublin/6727527": 1795390652,
+  "https://www.daft.ie/for-sale/63-bayside-boulevard-north-sutton-bayside-dublin-13/6736014": 1796234480,
   "https://www.daft.ie/for-sale/66-castlecurragh-park-blanchardstown-dublin-15-co-dublin/6729797": 1795532536,
   "https://www.daft.ie/for-sale/68-season-park-newtownmountkennedy-co-wicklow/6724254": 1795390627,
   "https://www.daft.ie/for-sale/7-ashton-drive-ashton-broc-swords-co-dublin/6725616": 1795390649,
@@ -7374,6 +7375,28 @@
    "url": "https://www.myhome.ie/residential/brochure/prospect-bay-homes-mount-prospect-avenue-clontarf-dublin-3/4938615",
    "viewings": []
   },
+  "4a7dd2a2c0": {
+   "_sent_at": 1796234480,
+   "address": "63 Bayside Boulevard North Sutton Bayside Dublin 13",
+   "agent_email": null,
+   "agent_name": null,
+   "agent_phone": null,
+   "bathrooms": null,
+   "bedrooms": null,
+   "ber": null,
+   "description": "",
+   "details_fetched": false,
+   "floor_area_m2": null,
+   "image": null,
+   "new_build": false,
+   "parking": null,
+   "price": null,
+   "property_type": null,
+   "sale_agreed": false,
+   "source": "daft",
+   "url": "https://www.daft.ie/for-sale/63-bayside-boulevard-north-sutton-bayside-dublin-13/6736014",
+   "viewings": []
+  },
   "4a8cca581c": {
    "_sent_at": 1793313173,
    "address": "120 Charlesland Wood Charlesland Greystones Co Wicklow",
@@ -8976,30 +8999,6 @@
    "source": "daft",
    "url": "https://www.daft.ie/for-sale/26-bellevue-park-booterstown-co-dublin/6709377",
    "viewings": []
-  },
-  "83c6f49a16": {
-   "_sent_at": 1793307264,
-   "address": "10 Kenilworth Lane West Rathgar Dublin 6",
-   "agent_email": null,
-   "agent_name": null,
-   "agent_phone": null,
-   "bathrooms": 2,
-   "bedrooms": 2,
-   "ber": null,
-   "description": "10 Kenilworth Lane West, Rathgar, Dublin 6, 2 Bed, asking price €695,000, brought to market by LWK Premium Collection, Residential - 5021829 (rated C)",
-   "details_fetched": true,
-   "floor_area_m2": null,
-   "image": "https://photos-a.propertyimages.ie/media/9/2/8/5021829/e694d80d-3eae-49b7-9919-71358c3c9ed5_x.jpg",
-   "new_build": false,
-   "parking": 2,
-   "price": 695000,
-   "property_type": "semi-detached",
-   "sale_agreed": false,
-   "source": "myhome",
-   "url": "https://www.myhome.ie/residential/brochure/10-kenilworth-lane-west-rathgar-dublin-6/5021829",
-   "viewings": [
-    "Viewing Highly Recommended"
-   ]
   },
   "840cfc68c0": {
    "_sent_at": 1793309276,
