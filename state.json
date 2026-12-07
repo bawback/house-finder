@@ -2,7 +2,7 @@
  "chats": [
   -4628346768
  ],
- "last_email_uid": 142,
+ "last_email_uid": 143,
  "last_full_sweep": 1796639453,
  "paused": false,
  "pending": {},
@@ -240,6 +240,7 @@
   "https://www.daft.ie/for-sale/6-great-commons-lusk-village-lusk-co-dublin/6735768": 1796221857,
   "https://www.daft.ie/for-sale/6-saddlers-avenue-with-attic-conversion-study-mulhuddart-dublin-15/6725055": 1795390627,
   "https://www.daft.ie/for-sale/6-saddlers-avenue-with-attic-conversion-study-mulhuddart-dublin-15/6725190": 1795390627,
+  "https://www.daft.ie/for-sale/6-stocking-wood-drive-rathfarnham-dublin-16/6738902": 1796662871,
   "https://www.daft.ie/for-sale/6-westmill-green-millers-glen-swords-co-dublin/6734206": 1796139059,
   "https://www.daft.ie/for-sale/60-monastery-walk-clondalkin-dublin-22/6725279": 1795390630,
   "https://www.daft.ie/for-sale/60-monastery-walk-clondalkin-dublin-22/6735977": 1796232658,
@@ -8483,30 +8484,6 @@
     "Early viewing of this superb home is highly recommended"
    ]
   },
-  "77c4ab7e72": {
-   "_sent_at": 1793307275,
-   "address": "49 Cypress Grove Road Templeogue Dublin 6W",
-   "agent_email": null,
-   "agent_name": null,
-   "agent_phone": null,
-   "bathrooms": 2,
-   "bedrooms": 4,
-   "ber": null,
-   "description": "49 Cypress Grove Road, Templeogue, Dublin 6W, 4 Bed, asking price €695,000, brought to market by Mullery O Gara Estate Agents, Residential - 4996299",
-   "details_fetched": true,
-   "floor_area_m2": 123.0,
-   "image": "https://photos-a.propertyimages.ie/media/9/9/2/4996299/395ea582-5180-4a1f-b494-e78a34ea8a4c_x.jpg",
-   "new_build": false,
-   "parking": 1,
-   "price": 695000,
-   "property_type": "semi-detached",
-   "sale_agreed": false,
-   "source": "myhome",
-   "url": "https://www.myhome.ie/residential/brochure/49-cypress-grove-road-templeogue-dublin-6w/4996299",
-   "viewings": [
-    "ie All Properties Houses For Sale Apartments For Sale Available to View Recently Added Properties Overseas Holiday Homes Properties For Auction Upcoming Auctions Auction BER Assessors Property Conveya"
-   ]
-  },
   "77c907bddc": {
    "_sent_at": 1793313170,
    "address": "35 Ballintyre Downs, Ballinteer, Dublin 16",
@@ -10696,6 +10673,28 @@
    "viewings": [
     "Important note: Details of upcoming viewings and latest offers are available at the Auctioneera website link above"
    ]
+  },
+  "b7adc11663": {
+   "_sent_at": 1796662871,
+   "address": "6 Stocking Wood Drive Rathfarnham Dublin 16",
+   "agent_email": null,
+   "agent_name": null,
+   "agent_phone": null,
+   "bathrooms": null,
+   "bedrooms": null,
+   "ber": null,
+   "description": "",
+   "details_fetched": false,
+   "floor_area_m2": null,
+   "image": null,
+   "new_build": false,
+   "parking": null,
+   "price": null,
+   "property_type": null,
+   "sale_agreed": false,
+   "source": "daft",
+   "url": "https://www.daft.ie/for-sale/6-stocking-wood-drive-rathfarnham-dublin-16/6738902",
+   "viewings": []
   },
   "bb30fd2fb9": {
    "_sent_at": 1793311380,
