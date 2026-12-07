@@ -2,7 +2,7 @@
  "chats": [
   -4628346768
  ],
- "last_email_uid": 141,
+ "last_email_uid": 142,
  "last_full_sweep": 1796639453,
  "paused": false,
  "pending": {},
@@ -250,6 +250,7 @@
   "https://www.daft.ie/for-sale/7-ashton-drive-ashton-broc-swords-co-dublin/6725616": 1795390649,
   "https://www.daft.ie/for-sale/71-diswellstown-way-castleknock-dublin-15/6728773": 1795446080,
   "https://www.daft.ie/for-sale/77-rossmore-avenue-newtownmountkennedy-co-wicklow/6727032": 1795390652,
+  "https://www.daft.ie/for-sale/8-highland-lawn-the-park-cabinteely-dublin-18/6712630": 1796661058,
   "https://www.daft.ie/for-sale/84-boroimhe-beech-boroimhe-swords-co-dublin/6682070": 1796036462,
   "https://www.daft.ie/for-sale/84-eden-villas-glasthule-co-dublin/6733410": 1796034677,
   "https://www.daft.ie/for-sale/85-kirvin-hill-broomhall-rathnew-co-wicklow/6737408": 1796394659,
@@ -7549,30 +7550,6 @@
     "Viewing is highly recommended"
    ]
   },
-  "5106738980": {
-   "_sent_at": 1793307271,
-   "address": "25 Fernhill Park Manor Estate Terenure Dublin 12",
-   "agent_email": null,
-   "agent_name": null,
-   "agent_phone": null,
-   "bathrooms": 2,
-   "bedrooms": 4,
-   "ber": null,
-   "description": "25 Fernhill Park, Manor Estate, Terenure, Dublin 12, 4 Bed, asking price €695,000, brought to market by DNG Terenure, Residential - 5036621 (rated D)",
-   "details_fetched": true,
-   "floor_area_m2": 132.0,
-   "image": "https://photos-a.propertyimages.ie/media/1/2/6/5036621/e834e6c0-8927-4f5f-8157-a0245166d410_x.jpg",
-   "new_build": false,
-   "parking": 1,
-   "price": 695000,
-   "property_type": "semi-detached",
-   "sale_agreed": false,
-   "source": "myhome",
-   "url": "https://www.myhome.ie/residential/brochure/25-fernhill-park-manor-estate-terenure-dublin-12/5036621",
-   "viewings": [
-    "Homes of this calibre and in such a desirable setting are sure to attract strong interest, and early viewing is highly recommended to fully appreciate all that this exceptional property has to offer"
-   ]
-  },
   "512cb5e541": {
    "_sent_at": 1793626259,
    "address": "The Hazel - Oakfield, Dunboyne, Meath",
@@ -8594,6 +8571,28 @@
    "sale_agreed": false,
    "source": "myhome",
    "url": "https://www.myhome.ie/residential/brochure/33-lissadel-crescent-malahide-co-dublin/4995183",
+   "viewings": []
+  },
+  "7b92e6d133": {
+   "_sent_at": 1796661058,
+   "address": "8 Highland Lawn The Park Cabinteely Dublin 18",
+   "agent_email": null,
+   "agent_name": null,
+   "agent_phone": null,
+   "bathrooms": null,
+   "bedrooms": null,
+   "ber": null,
+   "description": "",
+   "details_fetched": false,
+   "floor_area_m2": null,
+   "image": null,
+   "new_build": false,
+   "parking": null,
+   "price": null,
+   "property_type": null,
+   "sale_agreed": false,
+   "source": "daft",
+   "url": "https://www.daft.ie/for-sale/8-highland-lawn-the-park-cabinteely-dublin-18/6712630",
    "viewings": []
   },
   "7cb3784201": {
