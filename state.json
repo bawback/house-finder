@@ -2,7 +2,7 @@
  "chats": [
   -4628346768
  ],
- "last_email_uid": 157,
+ "last_email_uid": 159,
  "last_full_sweep": 1796860867,
  "paused": false,
  "pending": {},
@@ -162,6 +162,7 @@
   "https://www.daft.ie/for-sale/14-park-terrace-south-clongriffin-dublin-13-co-dublin/6726856": 1795390652,
   "https://www.daft.ie/for-sale/15-parkleigh-square-with-attic-conversion-seven-mills-clondalkin-dublin-22/6724191": 1795390627,
   "https://www.daft.ie/for-sale/15-the-heights-barnoaks-citywest-dublin-24/6725016": 1795390627,
+  "https://www.daft.ie/for-sale/15-waterside-grove-waterside-malahide-co-dublin/6741415": 1796915152,
   "https://www.daft.ie/for-sale/152-millrace-road-phoenix-park-racecourse-castleknock-navan-road-d7-dublin-15/6703065": 1795390744,
   "https://www.daft.ie/for-sale/16-sycamore-road-dublin-11-glasnevin-dublin-11/6731446": 1795694475,
   "https://www.daft.ie/for-sale/17-ivy-court-beaumont-woods-beaumont-dublin-9/6737860": 1796589047,
@@ -265,6 +266,7 @@
   "https://www.daft.ie/for-sale/9-castleview-heath-swords-swords-co-dublin/6736382": 1796815855,
   "https://www.daft.ie/for-sale/9-dunsoghly-way-dublin-11/6740277": 1796817669,
   "https://www.daft.ie/for-sale/9-myrtle-house-myrtle-drive-clarehall-dublin-13/6728749": 1795444266,
+  "https://www.daft.ie/for-sale/9-norsemans-lane-station-road-lusk-co-dublin/6709596": 1796915152,
   "https://www.daft.ie/for-sale/93-lally-road-dublin-10-ballyfermot-dublin-10/6738668": 1796652103,
   "https://www.daft.ie/for-sale/96-littlepace-woods-clonee-dublin-15/6722583": 1795798877,
   "https://www.daft.ie/for-sale/97-beech-grove-cottages-bray-road-cabinteely-dublin-18/6729098": 1795455076,
@@ -6719,6 +6721,28 @@
     "Kildare, W23 NX95 4 beds 3 baths Semi-Detached House Features Central Heating Garden Description Interested in this property? Sign up for mySherryFitz to arrange your viewing, see current offers, or m"
    ]
   },
+  "36d49f53ab": {
+   "_sent_at": 1796915152,
+   "address": "15 Waterside Grove Waterside Malahide Co Dublin",
+   "agent_email": null,
+   "agent_name": null,
+   "agent_phone": null,
+   "bathrooms": null,
+   "bedrooms": null,
+   "ber": null,
+   "description": "",
+   "details_fetched": false,
+   "floor_area_m2": null,
+   "image": null,
+   "new_build": false,
+   "parking": null,
+   "price": null,
+   "property_type": null,
+   "sale_agreed": false,
+   "source": "daft",
+   "url": "https://www.daft.ie/for-sale/15-waterside-grove-waterside-malahide-co-dublin/6741415",
+   "viewings": []
+  },
   "377773ee02": {
    "_sent_at": 1793313071,
    "address": "32 Malahide Road, Dublin 3, Marino, Dublin 3",
@@ -12148,31 +12172,6 @@
    "viewings": [
     "Early viewing is highly recommended contact",
     "104 sqm BER C 3 Bed / 3 Bath Terraced bungalow Parking to the front Oil fired heating Sunny rear garden In need of modernisation Bright and airy Well-proportioned layout throughout Bus stop directly o"
-   ]
-  },
-  "ee51cbfcc7": {
-   "_sent_at": 1793307278,
-   "address": "11 Marley Court Rathfarnham Dublin 14",
-   "agent_email": null,
-   "agent_name": null,
-   "agent_phone": null,
-   "bathrooms": 2,
-   "bedrooms": 4,
-   "ber": null,
-   "description": "11 Marley Court, Rathfarnham, Dublin 14, 4 Bed, asking price €545,000, brought to market by Russell Estate Agents, Residential - 5036934 (rated D)",
-   "details_fetched": true,
-   "floor_area_m2": 96.0,
-   "image": "https://photos-a.propertyimages.ie/media/4/3/9/5036934/ee127292-ab0d-49f3-a87a-1b922a217ec0_x.jpg",
-   "new_build": false,
-   "parking": 1,
-   "price": 545000,
-   "property_type": "semi-detached",
-   "sale_agreed": false,
-   "source": "myhome",
-   "url": "https://www.myhome.ie/residential/brochure/11-marley-court-rathfarnham-dublin-14/5036934",
-   "viewings": [
-    "Early viewing is highly recommended",
-    "Viewing is a must and available now by appointment"
    ]
   },
   "ee96db8e2d": {
