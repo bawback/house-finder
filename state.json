@@ -2,7 +2,7 @@
  "chats": [
   -4628346768
  ],
- "last_email_uid": 163,
+ "last_email_uid": 164,
  "last_full_sweep": 1796934651,
  "paused": false,
  "pending": {},
@@ -195,6 +195,7 @@
   "https://www.daft.ie/for-sale/23-edenbrook-grove-citywest-dublin-24/6739387": 1796733054,
   "https://www.daft.ie/for-sale/23-la-touche-drive-bluebell-dublin-12/6727356": 1795390652,
   "https://www.daft.ie/for-sale/23-willow-park-lawn-glasnevin-dublin-11/6714934": 1795433469,
+  "https://www.daft.ie/for-sale/235-charlesland-court-charlesland-greystones-co-wicklow/6742210": 1797001265,
   "https://www.daft.ie/for-sale/240-pace-road-littlepace-clonee-dublin-15/6725391": 1796052659,
   "https://www.daft.ie/for-sale/26-bellevue-park-booterstown-co-dublin/6709377": 1795390737,
   "https://www.daft.ie/for-sale/26-portersgate-way-clonsilla-dublin-15/6739468": 1796733054,
@@ -6237,6 +6238,28 @@
    "viewings": [
     "Early viewing of this property is Strongly Advised"
    ]
+  },
+  "1d28154c22": {
+   "_sent_at": 1797001265,
+   "address": "235 Charlesland Court Charlesland Greystones Co Wicklow",
+   "agent_email": null,
+   "agent_name": null,
+   "agent_phone": null,
+   "bathrooms": null,
+   "bedrooms": null,
+   "ber": null,
+   "description": "",
+   "details_fetched": false,
+   "floor_area_m2": null,
+   "image": null,
+   "new_build": false,
+   "parking": null,
+   "price": null,
+   "property_type": null,
+   "sale_agreed": false,
+   "source": "daft",
+   "url": "https://www.daft.ie/for-sale/235-charlesland-court-charlesland-greystones-co-wicklow/6742210",
+   "viewings": []
   },
   "1e5ff31e43": {
    "_sent_at": 1793307771,
@@ -12431,28 +12454,6 @@
    "viewings": [
     "Viewing is highly recommended"
    ]
-  },
-  "fb7f822dae": {
-   "_sent_at": 1793307282,
-   "address": "1 Stocking Wood Green Stocking Avenue Rathfarnham Dublin",
-   "agent_email": null,
-   "agent_name": null,
-   "agent_phone": null,
-   "bathrooms": 4,
-   "bedrooms": 4,
-   "ber": "B2",
-   "description": "1 Stocking Wood Green, Stocking Avenue, Rathfarnham, Dublin, 4 Bed, asking price €625,000, brought to market by LWK Premium Collection, Residential - 5026918 (rated B2)",
-   "details_fetched": true,
-   "floor_area_m2": 120.0,
-   "image": "https://photos-a.propertyimages.ie/media/8/1/9/5026918/3913e29d-a198-49c9-82d1-afa31c108daf_x.jpg",
-   "new_build": false,
-   "parking": 2,
-   "price": 625000,
-   "property_type": "terraced",
-   "sale_agreed": false,
-   "source": "myhome",
-   "url": "https://www.myhome.ie/residential/brochure/1-stocking-wood-green-stocking-avenue-rathfarnham-dublin/5026918",
-   "viewings": []
   },
   "fdadae67c2": {
    "_sent_at": 1793313188,
