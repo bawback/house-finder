@@ -62,6 +62,7 @@
    "Dunboyne",
    "Ratoath"
   ],
+  "areas_version": 2,
   "avoid_areas": [
    "Ballybrack",
    "Loughlinstown",
@@ -129,6 +130,7 @@
    "name": "",
    "phone": ""
   },
+  "county": "Dublin",
   "exclude_sale_agreed": true,
   "min_ber": "C1",
   "parking_min": 1,
@@ -12558,38 +12560,8 @@
    "listings": 0,
    "pages": 0
   },
-  "daft-kildare": {
-   "error": "skipped: site blocked an earlier search this run",
-   "listings": 0,
-   "pages": 0
-  },
-  "daft-meath": {
-   "error": "skipped: site blocked an earlier search this run",
-   "listings": 0,
-   "pages": 0
-  },
-  "daft-wicklow": {
-   "error": "skipped: site blocked an earlier search this run",
-   "listings": 0,
-   "pages": 0
-  },
   "myhome-dublin": {
    "error": "HTTP 403",
-   "listings": 0,
-   "pages": 0
-  },
-  "myhome-kildare": {
-   "error": "skipped: site blocked an earlier search this run",
-   "listings": 0,
-   "pages": 0
-  },
-  "myhome-meath": {
-   "error": "skipped: site blocked an earlier search this run",
-   "listings": 0,
-   "pages": 0
-  },
-  "myhome-wicklow": {
-   "error": "skipped: site blocked an earlier search this run",
    "listings": 0,
    "pages": 0
   }
