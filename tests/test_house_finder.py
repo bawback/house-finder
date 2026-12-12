@@ -222,8 +222,24 @@ def test_pairing_and_private(state):
 def test_avoided_areas(prefs):
     assert not evaluate(good_listing(address="12 Old Court, Little Bray, Co. Wicklow"), prefs).ok
     assert not evaluate(good_listing(address="5 Beech Park, Ballybrack, Co. Dublin"), prefs).ok
-    assert evaluate(good_listing(address="5 Main St, Bray, Co. Wicklow"), prefs).ok
     assert evaluate(good_listing(address="Castleknock, Dublin 15"), prefs).ok
+
+
+def test_dublin_only(prefs):
+    for addr in ("5 Main St, Bray, Co. Wicklow", "1 The Green, Greystones, Co. Wicklow",
+                 "2 Abbey Rd, Blackrock, Co. Louth", "3 Mill St, Maynooth, Co. Kildare"):
+        assert not evaluate(good_listing(address=addr), prefs).ok, addr
+    for addr in ("4 Elm Park, Ranelagh, Dublin 6", "9 Coast Rd, Malahide, Co. Dublin",
+                 "7 Ard Na Mara, Shankill, Co. Dublin", "10 Seafield Rd, Clontarf, Dublin 3"):
+        assert evaluate(good_listing(address=addr), prefs).ok, addr
+    assert not evaluate(good_listing(address="6 East Wall Rd, Dublin 3"), prefs).ok
+
+
+def test_saved_area_list_replaced_by_newer_version(tmp_path):
+    old = load_default_prefs()
+    old["areas"], old["areas_version"] = ["Greystones"], 1
+    s = State(tmp_path / "s.json", {"prefs": old})
+    assert "Greystones" not in s.prefs["areas"] and "Ranelagh" in s.prefs["areas"]
 
 
 def test_houses_only_by_default(prefs):

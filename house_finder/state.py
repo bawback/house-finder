@@ -61,8 +61,13 @@ class State:
             self.data["prefs"] = load_default_prefs()
         elif not self._defaults_merged:
             # Settings added to preferences.yaml after the bot first ran.
-            for key, value in load_default_prefs().items():
+            defaults = load_default_prefs()
+            for key, value in defaults.items():
                 self.data["prefs"].setdefault(key, value)
+            # A newer area list in preferences.yaml replaces the saved one.
+            if defaults.get("areas_version", 0) > self.data["prefs"].get("areas_version", 0):
+                self.data["prefs"]["areas"] = defaults["areas"]
+                self.data["prefs"]["areas_version"] = defaults["areas_version"]
         self._defaults_merged = True
         return self.data["prefs"]
 

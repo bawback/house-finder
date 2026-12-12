@@ -27,17 +27,16 @@ log = logging.getLogger(__name__)
 PAGE_DELAY_SECONDS = 2
 MAX_PAGES_PER_SEARCH = 40
 
-DAFT_COUNTIES = ["dublin", "wicklow", "kildare", "meath"]
+DAFT_COUNTIES = ["dublin"]
 # Paths under /residential/. "dublin/property-for-sale-in-..." covers places without a postal
 # district, such as Blackrock, Dalkey or Malahide; it includes apartments, filtered out here.
 MYHOME_AREAS = ["dublin-4/house-for-sale", "dublin-6/house-for-sale", "dublin-6w/house-for-sale",
                 "dublin-14/house-for-sale", "dublin-16/house-for-sale", "dublin-18/house-for-sale",
                 "dublin-3/house-for-sale", "dublin-13/house-for-sale", "dublin-15/house-for-sale",
-                "dublin/property-for-sale-in-dublin-south-county", "dublin/property-for-sale-in-dublin-north-county",
-                "wicklow/house-for-sale", "kildare/house-for-sale", "meath/house-for-sale"]
+                "dublin-9/house-for-sale",
+                "dublin/property-for-sale-in-dublin-south-county", "dublin/property-for-sale-in-dublin-north-county"]
 
-MYHOME_QUICK_AREAS = ["dublin/property-for-sale", "wicklow/house-for-sale",
-                      "kildare/house-for-sale", "meath/house-for-sale"]
+MYHOME_QUICK_AREAS = ["dublin/property-for-sale"]
 
 
 @dataclass

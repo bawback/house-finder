@@ -78,6 +78,9 @@ def evaluate(listing: Listing, prefs: dict) -> Verdict:
     if listing.price is not None and listing.price > budget.get("max", 10**9):
         reject(f"price {listing.price} over budget")
 
+    county = prefs.get("county")
+    if county and _fold(county) not in _fold(listing.address):
+        reject(f"not in County {county}")
     area = matches_area(listing.address, prefs.get("areas") or [])
     if area is None:
         reject("area not in list")
