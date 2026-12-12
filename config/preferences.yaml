@@ -23,7 +23,7 @@ county: Dublin
 
 # A listing must also name one of these good Dublin areas in its address.
 # Bump areas_version when changing this list, so the bot replaces the saved list with it.
-areas_version: 2
+areas_version: 3
 areas:
   # Dublin 4 and 6
   - Ballsbridge

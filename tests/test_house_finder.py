@@ -242,6 +242,14 @@ def test_saved_area_list_replaced_by_newer_version(tmp_path):
     assert "Greystones" not in s.prefs["areas"] and "Ranelagh" in s.prefs["areas"]
 
 
+def test_saved_area_list_without_version_is_replaced(tmp_path):
+    old = load_default_prefs()
+    old["areas"] = ["Greystones"]
+    del old["areas_version"]
+    s = State(tmp_path / "s.json", {"prefs": old})
+    assert s.prefs["areas"] == load_default_prefs()["areas"]
+
+
 def test_houses_only_by_default(prefs):
     v = evaluate(good_listing(property_type="apartment"), prefs)
     assert not v.ok
