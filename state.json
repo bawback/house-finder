@@ -2,7 +2,7 @@
  "chats": [
   -4628346768
  ],
- "last_email_uid": 187,
+ "last_email_uid": 190,
  "last_full_sweep": 1797591682,
  "paused": false,
  "pending": {},
@@ -152,6 +152,7 @@
   "https://www.daft.ie/for-sale/105-the-dale-belgard-heights-kingswood-dublin-24/6729581": 1795523460,
   "https://www.daft.ie/for-sale/11-oakview-close-with-attic-conversion-hartstown-dublin-15/6735032": 1796146259,
   "https://www.daft.ie/for-sale/110-newhaven-bay-balbriggan-balbriggan-co-dublin/6733595": 1796041863,
+  "https://www.daft.ie/for-sale/12-glenbourne-park-leopardstown-valley-leopardstown-dublin-18/6718451": 1797615054,
   "https://www.daft.ie/for-sale/12-haydens-park-way-lucan-lucan-co-dublin/6737248": 1796401857,
   "https://www.daft.ie/for-sale/12-oldbridge-green-lucan-co-dublin/6724614": 1795390627,
   "https://www.daft.ie/for-sale/12-warrenstown-court-mulhuddart-mulhuddart-dublin-15/6743459": 1797262251,
@@ -244,6 +245,7 @@
   "https://www.daft.ie/for-sale/40-marlfield-green-kiltipper-dublin-24/6711026": 1795795273,
   "https://www.daft.ie/for-sale/41-barons-hall-rise-balbriggan-co-dublin/6720503": 1795390627,
   "https://www.daft.ie/for-sale/41-brookdale-way-swords-co-dublin/6725602": 1795390633,
+  "https://www.daft.ie/for-sale/41-brookdale-way-swords-co-dublin/6746535": 1797615053,
   "https://www.daft.ie/for-sale/41-chapel-close-naul-road-plus-attic-conversion-balbriggan-co-dublin/6733934": 1796306662,
   "https://www.daft.ie/for-sale/42-chapel-hill-garristown-co-dublin/6745029": 1797537685,
   "https://www.daft.ie/for-sale/43-highfield-crescent-swords-co-dublin/6732623": 1795798877,
@@ -283,6 +285,7 @@
   "https://www.daft.ie/for-sale/71-diswellstown-way-castleknock-dublin-15/6728773": 1795446080,
   "https://www.daft.ie/for-sale/71-drynam-drive-drynam-hall-kinsealy-co-dublin/6745650": 1797598864,
   "https://www.daft.ie/for-sale/77-rossmore-avenue-newtownmountkennedy-co-wicklow/6727032": 1795390652,
+  "https://www.daft.ie/for-sale/7a-forest-road-swords-co-dublin/6746537": 1797615053,
   "https://www.daft.ie/for-sale/8-highland-lawn-the-park-cabinteely-dublin-18/6712630": 1796661058,
   "https://www.daft.ie/for-sale/8-the-glen-blessington-abbey-blessington-co-wicklow/6744011": 1797339663,
   "https://www.daft.ie/for-sale/84-boroimhe-beech-boroimhe-swords-co-dublin/6682070": 1796036462,
@@ -8551,30 +8554,6 @@
     "This sale represents a rare opportunity to acquire a beautifully situated home, in a truly splendid location just moments from a wealth of amenities in the university town of Maynooth and immediate vi"
    ]
   },
-  "777db3d419": {
-   "_sent_at": 1793307285,
-   "address": "67 Beech Hill Drive Donnybrook Dublin 4",
-   "agent_email": null,
-   "agent_name": null,
-   "agent_phone": null,
-   "bathrooms": 2,
-   "bedrooms": 3,
-   "ber": null,
-   "description": "67 Beech Hill Drive, Donnybrook, Dublin 4, 3 Bed, asking price €635,000, brought to market by DNG Donnybrook, Residential - 5027812 (rated D)",
-   "details_fetched": true,
-   "floor_area_m2": 105.0,
-   "image": "https://photos-a.propertyimages.ie/media/2/1/8/5027812/c0f92f8b-117e-430d-82ec-200b305eec65_x.jpg",
-   "new_build": false,
-   "parking": null,
-   "price": 635000,
-   "property_type": "end-of-terrace",
-   "sale_agreed": false,
-   "source": "myhome",
-   "url": "https://www.myhome.ie/residential/brochure/67-beech-hill-drive-donnybrook-dublin-4/5027812",
-   "viewings": [
-    "Early viewing of this superb home is highly recommended"
-   ]
-  },
   "77c907bddc": {
    "_sent_at": 1793313170,
    "address": "35 Ballintyre Downs, Ballinteer, Dublin 16",
@@ -10532,6 +10511,28 @@
    "viewings": [
     "Early viewing is highly recommended"
    ]
+  },
+  "b0a9afd60e": {
+   "_sent_at": 1797615054,
+   "address": "12 Glenbourne Park Leopardstown Valley Leopardstown Dublin 18",
+   "agent_email": null,
+   "agent_name": null,
+   "agent_phone": null,
+   "bathrooms": null,
+   "bedrooms": null,
+   "ber": null,
+   "description": "",
+   "details_fetched": false,
+   "floor_area_m2": null,
+   "image": null,
+   "new_build": false,
+   "parking": null,
+   "price": null,
+   "property_type": null,
+   "sale_agreed": false,
+   "source": "daft",
+   "url": "https://www.daft.ie/for-sale/12-glenbourne-park-leopardstown-valley-leopardstown-dublin-18/6718451",
+   "viewings": []
   },
   "b17487fb70": {
    "_sent_at": 1793309858,
