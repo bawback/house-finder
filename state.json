@@ -2,7 +2,7 @@
  "chats": [
   -4628346768
  ],
- "last_email_uid": 237,
+ "last_email_uid": 238,
  "last_full_sweep": 1798104656,
  "paused": false,
  "pending": {},
@@ -248,6 +248,7 @@
   "https://www.daft.ie/for-sale/3-watson-avenue-killiney-co-dublin/6726052": 1795390750,
   "https://www.daft.ie/for-sale/30-belfry-downs-plus-attic-conversion-citywest-dublin-24/6737401": 1796670064,
   "https://www.daft.ie/for-sale/30-broadfield-meadows-rathcoole-co-dublin/6729545": 1795521675,
+  "https://www.daft.ie/for-sale/30-church-street-skerries-co-dublin/6748874": 1798106470,
   "https://www.daft.ie/for-sale/30-the-grange-kill-othe-grange-blackrock-co-dublin/6682975": 1795390747,
   "https://www.daft.ie/for-sale/31-beechfield-drive-clonee-dublin-15-co-dublin/6747248": 1797854463,
   "https://www.daft.ie/for-sale/31-carrigmore-drive-aylesbury-tallaght-dublin-24/6708246": 1796293852,
@@ -5835,28 +5836,6 @@
    "url": "https://www.myhome.ie/residential/brochure/10-bayview-crescent-killiney-co-dublin/5038794",
    "viewings": []
   },
-  "08ee05285b": {
-   "_sent_at": 1793307296,
-   "address": "44 Poolbeg Quay Pigeon House Road Ringsend Dublin 4",
-   "agent_email": null,
-   "agent_name": null,
-   "agent_phone": null,
-   "bathrooms": 2,
-   "bedrooms": 3,
-   "ber": null,
-   "description": "44 Poolbeg Quay, Pigeon House Road, Ringsend, Dublin 4, 3 Bed, asking price €625,000, brought to market by Sherry FitzGerald Sandymount, Residential - 5008848 (rated B)",
-   "details_fetched": true,
-   "floor_area_m2": 83.0,
-   "image": "https://photos-a.propertyimages.ie/media/8/4/8/5008848/a179be96-6627-4d5c-8536-2fccaf89ec8d_x.jpg",
-   "new_build": false,
-   "parking": null,
-   "price": 625000,
-   "property_type": "terraced",
-   "sale_agreed": false,
-   "source": "myhome",
-   "url": "https://www.myhome.ie/residential/brochure/44-poolbeg-quay-pigeon-house-road-ringsend-dublin-4/5008848",
-   "viewings": []
-  },
   "0956f83b1f": {
    "_sent_at": 1793313136,
    "address": "6 Stocking Wood Green, Stocking Avenue, Rathfarnham, Dublin 16",
@@ -10857,6 +10836,28 @@
    "url": "https://www.daft.ie/for-sale/6-stocking-wood-drive-rathfarnham-dublin-16/6738902",
    "viewings": []
   },
+  "b7dbb09cef": {
+   "_sent_at": 1798106470,
+   "address": "30 Church Street Skerries Co Dublin",
+   "agent_email": null,
+   "agent_name": null,
+   "agent_phone": null,
+   "bathrooms": null,
+   "bedrooms": null,
+   "ber": null,
+   "description": "",
+   "details_fetched": false,
+   "floor_area_m2": null,
+   "image": null,
+   "new_build": false,
+   "parking": null,
+   "price": null,
+   "property_type": null,
+   "sale_agreed": false,
+   "source": "daft",
+   "url": "https://www.daft.ie/for-sale/30-church-street-skerries-co-dublin/6748874",
+   "viewings": []
+  },
   "bb30fd2fb9": {
    "_sent_at": 1793311380,
    "address": "25 Woodstock, Kilcoole, Wicklow",
@@ -12628,63 +12629,8 @@
    "listings": 0,
    "pages": 0
   },
-  "myhome-dublin-13": {
-   "error": "skipped: site blocked an earlier search this run",
-   "listings": 0,
-   "pages": 0
-  },
-  "myhome-dublin-14": {
-   "error": "skipped: site blocked an earlier search this run",
-   "listings": 0,
-   "pages": 0
-  },
-  "myhome-dublin-15": {
-   "error": "skipped: site blocked an earlier search this run",
-   "listings": 0,
-   "pages": 0
-  },
-  "myhome-dublin-16": {
-   "error": "skipped: site blocked an earlier search this run",
-   "listings": 0,
-   "pages": 0
-  },
-  "myhome-dublin-18": {
-   "error": "skipped: site blocked an earlier search this run",
-   "listings": 0,
-   "pages": 0
-  },
-  "myhome-dublin-3": {
-   "error": "skipped: site blocked an earlier search this run",
-   "listings": 0,
-   "pages": 0
-  },
-  "myhome-dublin-4": {
+  "myhome-dublin": {
    "error": "HTTP 403",
-   "listings": 0,
-   "pages": 0
-  },
-  "myhome-dublin-6": {
-   "error": "skipped: site blocked an earlier search this run",
-   "listings": 0,
-   "pages": 0
-  },
-  "myhome-dublin-6w": {
-   "error": "skipped: site blocked an earlier search this run",
-   "listings": 0,
-   "pages": 0
-  },
-  "myhome-dublin-9": {
-   "error": "skipped: site blocked an earlier search this run",
-   "listings": 0,
-   "pages": 0
-  },
-  "myhome-dublin-north-county": {
-   "error": "skipped: site blocked an earlier search this run",
-   "listings": 0,
-   "pages": 0
-  },
-  "myhome-dublin-south-county": {
-   "error": "skipped: site blocked an earlier search this run",
    "listings": 0,
    "pages": 0
   }
